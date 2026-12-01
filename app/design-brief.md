@@ -1,0 +1,31 @@
+# KreativBF — design brief
+
+- Product: KreativBF, a Burkina Faso-first marketplace connecting brands and businesses with UGC creators.
+- Audience: local SMEs, shops, restaurants, beauty and fashion brands, startups, and independent video/photo creators.
+- Design read: make a fragmented creative market feel accessible, credible, energetic, and commercially useful.
+- Concept spine: **the creative match** — every interaction should feel like a clear connection between a business need and a creator's craft.
+- Delivery tier: cinema-lite, with an editorial product layout and a kinetic type / floating-portfolio hero.
+- Animation mode: **non-animated — user declined paid video generation and requested a no-extra-cost alternative**. CSS/SVG motion, card depth, and scroll reveals only; no video generation, no autoplay media, no paid assets.
+- Tier-1 expression: D3-inspired kinetic typography with a responsive floating creator portfolio constellation. The hero headline assembles in two staggered lines while portfolio tiles drift subtly around a phone-shaped UGC preview.
+- Locked palette: cobalt `#3157E8`, paper `#F6F7FB`, ink `#171C2C`, coral `#FF7668`, soft yellow `#F2C96D`, pale blue `#E7ECFF`. The cool paper base and saturated cobalt establish trust; coral and yellow add human energy without a generic dark neon-tech look.
+- Locked type: Space Grotesk for display, DM Sans for interface and body; geometric, legible, and contemporary.
+- Corner language: medium-radius surfaces with crisp outlines; rounded pills only for filters and status labels.
+- CTA garment set: cobalt solid primary, white outlined secondary, coral text accent; short action verbs.
+- Logo: custom monogram built from two interlocking angled forms suggesting a creator's frame and a business connection; wordmark “KreativBF”.
+- Brand voice: direct, accessible, confident; French-first, with plain business language and no inflated promises.
+- Primary promise: find a creator, brief a campaign, and work with clear expectations.
+- Primary CTA: “Trouver un créateur”.
+- Secondary CTA: “Déposer un brief”.
+- Launch geography: Burkina Faso only; Bobo-Dioulasso and Ouagadougou examples, no invented nationwide coverage claims.
+- Revenue model: 15% commission per completed order, clearly disclosed as the intended platform model.
+- MVP journey: Discover creators → compare portfolios and services → submit a brief → agree scope and delivery → confirm completion.
+- Trust model: visible creator profiles, examples, service tags, response-time labels clearly marked as illustrative until verified, and a transparent workflow.
+- Current operating constraint: no Supabase reactivation and no paid video generation. This release is a front-end prototype with local interactions and demo profiles.
+- Data rule: demo creators and sample briefs are labelled as examples; forms do not claim to create a real account, order, or payment.
+- Payment rule: no online payment or escrow in this release. Manual coordination is a future MVP stage.
+- Mobile framing: single-column hero and stacked creator cards; nav collapses to a compact menu; all focal content stays within a 360px viewport.
+- Motion: CSS-only entrance, floating portfolio tiles, hover/focus elevation, and reduced-motion fallbacks.
+- Accessibility: semantic headings, keyboard-operable buttons, visible focus, labels on forms, and `prefers-reduced-motion` support.
+- SEO title: KreativBF — Le talent créatif au service des marques.
+- SEO description: Trouvez des créateurs UGC au Burkina Faso, découvrez leurs portfolios et préparez vos briefs de campagne.
+- Community publication: user opted in; publish only after a successful deployment and complete page metadata.
